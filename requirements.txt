@@ -1,0 +1,5 @@
+openrouter
+pandas
+python-dotenv
+pytest
+kagglehub
